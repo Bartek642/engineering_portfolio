@@ -1,23 +1,16 @@
-# Reverse Engineering & CAD Reconstruction
+# Kailh Purple Iris - keyboard switch
 
-A collection of physical objects recreated in CAD.
+Short description of the reconstruction.
 
-## Projects
+![Assembled model](images/kailh_assembled.png)
+*Complete CAD assembly.*
 
-### [Object name]
+![Exploded view](images/kailh_exploded.png)
+*Individual components and internal construction.*
 
-- Software: Autodesk Fusion
-- Method: Manual measurements and CAD reconstruction
-- Scope: Geometric and visual reproduction
+# KCD1 - on/off switch
 
-#### Preview
+Short description of the reconstruction.
 
-![CAD model](images/model.png)
-
-#### Process
-Short description of the object, measurements,
-modeling approach and any challenges.
-
-#### Files
-- CAD source
-- STEP export
+![Assembled model](images/kcd1_assembled.png)
+*Complete CAD assembly.*

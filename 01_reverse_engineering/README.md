@@ -12,5 +12,5 @@ Short description of the reconstruction.
 
 Short description of the reconstruction.
 
-![Assembled model](images/kcd1_assembled.png)
+![Assembled model](images/kcd1 photo.jpg)
 *Complete CAD assembly.*

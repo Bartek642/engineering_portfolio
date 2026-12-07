@@ -10,7 +10,8 @@ Short description of the reconstruction.
 
 # KCD1 - on/off switch
 
-Short description of the reconstruction.
+Reconstruction of a rocker switch, including its
+housing, mechanism and electrical contacts.
 
 ![Assembled model](images/kcd1_testphoto.jpg)
 *Complete CAD assembly.*

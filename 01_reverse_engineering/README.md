@@ -1,11 +1,12 @@
 # Kailh Purple Iris - keyboard switch
 
-Short description of the reconstruction.
+Reconstruction of a keyboard switch, including its
+housing, mechanism and electrical contacts.
 
-![Assembled model](images/kailh_assembled.png)
+![Assembled model](images/kailh/kailh_all.png)
 *Complete CAD assembly.*
 
-![Exploded view](images/kailh_exploded.png)
+![Exploded view](images/kailh/kailh_exploded.png)
 *Individual components and internal construction.*
 
 # KCD1 - on/off switch
@@ -13,5 +14,8 @@ Short description of the reconstruction.
 Reconstruction of a rocker switch, including its
 housing, mechanism and electrical contacts.
 
-![Assembled model](images/kcd1/kcd1_testphoto.jpg)
+![Assembled model](images/kcd1/kcd1_all.png)
 *Complete CAD assembly.*
+
+![Exploded view](images/kcd1/kcd1_exploded.png)
+*Individual components and internal construction.*

@@ -1,3 +1,4 @@
+# Kailh Purple Iris - keyboard switch
 <table>
   <tr>
     <td align="center">
@@ -13,6 +14,7 @@
   </tr>
 </table>
 
+# KCD1 - on/off switch
 <table>
   <tr>
     <td align="center">
